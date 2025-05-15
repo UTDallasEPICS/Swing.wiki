@@ -15,27 +15,15 @@
 - The AI model must be continuously trainable and updatable, with performance targeting 90% accuracy across predefined motion quality metrics. 
 
 # System Performance & Reliability 
-
-    The analysis system must achieve at least 99% uptime to ensure reliability during uploads, processing, and feedback. 
-
-    In the event of system failure, video uploads and their processing states must be recoverable without data loss. 
-
-    All user data and processing logs must be securely stored and encrypted, adhering to best practices for privacy and data handling. 
-
- 
+- The analysis system must achieve at least 99% uptime to ensure reliability during uploads, processing, and feedback. 
+- In the event of system failure, video uploads and their processing states must be recoverable without data loss. 
+- All user data and processing logs must be securely stored and encrypted, adhering to best practices for privacy and data handling. 
 
 # User Dashboard & Interaction 
-
-    The dashboard must present the latest swing results alongside a historical record of past uploads and outcomes. 
-
-    Users must be able to toggle between raw metrics and AI-driven improvement feedback. 
-
-    The website must maintain a responsive design for seamless interaction across desktop and mobile devices. 
-
- 
+- The dashboard must present the latest swing results alongside a historical record of past uploads and outcomes. 
+- Users must be able to toggle between raw metrics and AI-driven improvement feedback. 
+- The website must maintain a responsive design for seamless interaction across desktop and mobile devices. 
 
 # Documentation & Code Management 
-
-    All project code, designs, and documentation must be version-controlled using GitHub, with branching strategies clearly defined. 
-
-    Setup instructions, environment configuration, and deployment steps must be fully documented for both developers and stakeholders. 
+- All project code, designs, and documentation must be version-controlled using GitHub, with branching strategies clearly defined. 
+- Setup instructions, environment configuration, and deployment steps must be fully documented for both developers and stakeholders. 
