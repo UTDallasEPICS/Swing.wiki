@@ -10,14 +10,8 @@
 - Use for login purposes
 - Verifies users for security purposes
 ## Why:
-- Cheaper than using AWS
-
-# NPM
-## Purpose/Use
--
-
-# Auth0:
-## Purpose/Use
+- Free
+- Does not use AWS
 
 # MediaPipe
 ## Purpose/Use
