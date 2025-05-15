@@ -9,10 +9,15 @@
 # NPM
 -
 
-#Auth0:
+# Auth0:
 
 # MediaPipe
+- Used to implement tracking of UCP patients
+- Free to use
 
 # Numpy
+- Use for plotting data and creating graphs
+- 
 
 # Pandas
+- 
