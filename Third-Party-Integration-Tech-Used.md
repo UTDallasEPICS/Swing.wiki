@@ -25,10 +25,15 @@
 - Free to use
 
 # Numpy
-## Purpose/Use
+## Purpose/Use:
 - Use for plotting data and creating graphs
-- 
+## Why:
+- Open-source with documentation
+- Free
 
-# Pandas
-## Purpose/Use
-- 
+# Pandas (Not fully implemented yet)
+## Purpose/Use:
+- Use for data analysis tools
+## Why:
+- Open-source with documentation
+- Free
